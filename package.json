@@ -1,0 +1,21 @@
+{
+  "name": "linkedin-mini-platform",
+  "version": "1.0.0",
+  "description": "A mini LinkedIn-like community platform built with MERN stack",
+  "main": "index.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "server": "nodemon backend/server.js",
+    "client": "cd frontend && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-client": "cd frontend && npm install",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": ["mern", "linkedin", "social", "community"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2"
+  }
+} 
